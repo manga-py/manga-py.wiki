@@ -2,7 +2,7 @@
 
 ## Tasks
 
-- [ ] Multiple urls
+- [x] Multiple urls
 - [ ] API
 - [ ] Logging
 - [ ] --update-all
