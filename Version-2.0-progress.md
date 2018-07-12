@@ -15,3 +15,5 @@
 
 ## Difficulties
 
+- [ ] Command line tab completion on Windows OS
+
